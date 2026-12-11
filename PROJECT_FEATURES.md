@@ -11,3 +11,9 @@ Customers can create an account using their name, email, phone number, and passw
 Registered customers can log in to their SmartCourier accounts using their email and password to access their account dashboard.
 
 **Status: Implemented**
+
+## US-03: Customer Logout
+
+Customers can securely log out of their SmartCourier accounts. Protected pages require authentication again after logout.
+
+**Status: Documented**
