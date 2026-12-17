@@ -18,4 +18,4 @@ Customers can enter receiver name, phone number, and destination address when bo
 
 **Status: Documented**
 
-US-07: Parcel Origin and Destination - Customer can select parcel origin and destination. The system validates and stores the location details with the booking.
+
