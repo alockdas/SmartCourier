@@ -18,4 +18,4 @@ Customers can enter receiver name, phone number, and destination address when bo
 
 **Status: Documented**
 
-US-06: Parcel Type and Weight - Customer can select parcel type and provide parcel weight. The system validates and saves the information.
+
