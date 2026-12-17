@@ -17,3 +17,5 @@ Registered customers can log in to their SmartCourier accounts using their email
 Customers can enter receiver name, phone number, and destination address when booking a parcel. All required receiver information must be captured and validated.
 
 **Status: Documented**
+
+US-07: Parcel Origin and Destination - Customer can select parcel origin and destination. The system validates and stores the location details with the booking.
