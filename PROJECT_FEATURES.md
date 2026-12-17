@@ -17,3 +17,5 @@ Registered customers can log in to their SmartCourier accounts using their email
 Customers can enter receiver name, phone number, and destination address when booking a parcel. All required receiver information must be captured and validated.
 
 **Status: Documented**
+
+US-06: Parcel Type and Weight - Customer can select parcel type and provide parcel weight. The system validates and saves the information.
