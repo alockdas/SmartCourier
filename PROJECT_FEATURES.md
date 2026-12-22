@@ -11,7 +11,7 @@ Customers can create an account using their name, email, phone number, and passw
 Registered customers can log in to their SmartCourier accounts using their email and password to access their account dashboard.
 
 **Status: Implemented**
-#3 DOne
+#3 approve
 **Status: Documented**
 
 
